@@ -1,0 +1,8 @@
+fs,mount,baris_file,baris_utuh,fsck_kode
+ext4-journal,ok,3240,3240,0
+ext4-nojournal,ok,3420,3420,4
+f2fs,ok,3420,3420,0
+xfs,ok,3300,3300,0
+btrfs,ok,3240,3240,0
+vfat,ok,3420,3420,1
+exfat,ok,3420,3420,0
