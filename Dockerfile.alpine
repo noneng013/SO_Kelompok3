@@ -1,0 +1,8 @@
+# Dockerfile.alpine - gateway IoT (Mosquitto + dashboard) berbasis Alpine
+FROM alpine:3
+RUN apk add --no-cache mosquitto python3 py3-paho-mqtt
+COPY mosquitto.conf /etc/mosquitto/mosquitto.conf
+COPY dashboard.py entrypoint.sh /app/
+RUN chmod +x /app/entrypoint.sh
+EXPOSE 1883 8080
+ENTRYPOINT ["/app/entrypoint.sh"]

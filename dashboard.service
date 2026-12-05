@@ -1,0 +1,14 @@
+[Unit]
+Description=Dashboard gateway IoT kebun pintar
+After=mosquitto.service
+Wants=mosquitto.service
+
+[Service]
+User=nobody
+Environment=HTTP_PORT=8080
+ExecStart=/usr/bin/python3 /opt/gateway/dashboard.py
+Restart=on-failure
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target
